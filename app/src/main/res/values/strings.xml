@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ExamenU1</string>
+    <string name="titulo">Convertidor de grados</string>
+    <string name="celsius">C°</string>
+    <string name="farenheit">F°</string>
+    <string name="Kelvin">K°</string>
+    <string name="btnC">°C</string>
+    <string name="btnF">°F</string>
+    <string name="btnK">°K</string>
+    <string name="error">Por favor introduce algo en el campo de la temperatura seleccionada</string>
+    <string name="errorVacio"> </string>
+
+
+
+
+</resources>

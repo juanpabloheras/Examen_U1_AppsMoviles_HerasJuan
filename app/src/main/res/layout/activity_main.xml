@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="46dp"
+        android:layout_marginTop="16dp"
+        android:text="@string/titulo"
+        android:textSize="24sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/etK"
+        android:layout_width="0dp"
+        android:layout_height="47dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tvKelvin"
+        app:layout_constraintEnd_toStartOf="@+id/btnGK"
+        app:layout_constraintStart_toStartOf="@+id/etF" />
+
+    <EditText
+        android:id="@+id/etC"
+        android:layout_width="0dp"
+        android:layout_height="46dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tvCelsius"
+        app:layout_constraintEnd_toEndOf="@+id/etF"
+        app:layout_constraintStart_toStartOf="@+id/etF" />
+
+    <TextView
+        android:id="@+id/tvCelsius"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="35dp"
+        android:layout_marginEnd="6dp"
+        android:text="@string/celsius"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toStartOf="@+id/etC"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitulo" />
+
+    <EditText
+        android:id="@+id/etF"
+        android:layout_width="0dp"
+        android:layout_height="47dp"
+        android:layout_marginStart="35dp"
+        android:layout_marginTop="53dp"
+        android:layout_marginEnd="34dp"
+        android:layout_marginBottom="52dp"
+        android:ems="10"
+        android:inputType="numberDecimal"
+        app:layout_constraintBottom_toBottomOf="@+id/etK"
+        app:layout_constraintEnd_toEndOf="@+id/tvTitulo"
+        app:layout_constraintStart_toStartOf="@+id/btnGC"
+        app:layout_constraintTop_toTopOf="@+id/etC" />
+
+    <TextView
+        android:id="@+id/tvFarenheit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="8dp"
+        android:text="@string/farenheit"
+        android:textSize="20sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/etF"
+        app:layout_constraintEnd_toStartOf="@+id/etF" />
+
+    <TextView
+        android:id="@+id/tvKelvin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="188dp"
+        android:layout_marginEnd="6dp"
+        android:text="@string/Kelvin"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toStartOf="@+id/etK"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnGC"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="18dp"
+        android:backgroundTint="@color/black"
+        android:insetTop="0dp"
+        android:rotationX="0"
+        android:text="@string/celsius"
+        android:textSize="20sp"
+        app:cornerRadius="@dimen/cardview_compat_inset_shadow"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btnGF"
+        app:layout_constraintEnd_toStartOf="@+id/btnGF" />
+
+    <Button
+        android:id="@+id/btnGF"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="23dp"
+        android:layout_marginEnd="16dp"
+        android:backgroundTint="@color/black"
+        android:insetTop="0dp"
+        android:rotationX="0"
+        android:text="@string/farenheit"
+        android:textSize="20sp"
+        app:cornerRadius="@dimen/cardview_compat_inset_shadow"
+        app:layout_constraintEnd_toStartOf="@+id/btnGK"
+        app:layout_constraintTop_toBottomOf="@+id/etK" />
+
+    <Button
+        android:id="@+id/btnGK"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="75dp"
+        android:backgroundTint="@color/black"
+        android:insetTop="0dp"
+        android:rotationX="0"
+        android:text="@string/Kelvin"
+        android:textSize="20sp"
+        app:cornerRadius="@dimen/cardview_compat_inset_shadow"
+        app:layout_constraintBaseline_toBaselineOf="@+id/btnGF"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:id="@+id/tvError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="28dp"
+        android:layout_marginTop="45dp"
+        android:text="@string/errorVacio"
+        app:layout_constraintStart_toStartOf="@+id/btnGC"
+        app:layout_constraintTop_toBottomOf="@+id/btnGC" />
+</androidx.constraintlayout.widget.ConstraintLayout>
